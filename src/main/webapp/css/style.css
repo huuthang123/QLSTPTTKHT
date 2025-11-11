@@ -1,0 +1,51 @@
+/* === style.css: giao diện chung cho toàn hệ thống QLST === */
+
+/* Reset đơn giản */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  color: #023047;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h2 {
+  color: #0077b6;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 2px #bde0fe;
+}
+
+p {
+  margin-top: 30px;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  background-color: #0096c7;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+a:hover {
+  background-color: #0077b6;
+  transform: scale(1.05);
+}
+
+footer {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}

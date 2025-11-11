@@ -1,0 +1,97 @@
+/* === login.css: giao diện riêng cho trang đăng nhập === */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #caf0f8, #f9fdff);
+  color: #023047;
+  text-align: center;
+  margin: 0;
+  padding-top: 80px;
+}
+
+/* khung chính */
+.login-container {
+  display: inline-block;
+  background: #fff;
+  padding: 40px 60px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-container h2 {
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  color: #023047;
+}
+
+input[type=text],
+input[type=password] {
+  width: 250px;
+  padding: 8px;
+  margin: 8px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* nút đăng nhập */
+.btn-login {
+  background-color: #0096c7;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-login:hover {
+  background-color: #0077b6;
+  transform: scale(1.05);
+}
+
+/* nút về trang chủ */
+.btn-home {
+  display: inline-block;
+  background-color: #8ecae6;
+  color: #023047;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+.btn-home:hover {
+  background-color: #219ebc;
+  color: #fff;
+}
+
+a {
+  color: #0096c7;
+  text-decoration: none;
+}
+a:hover {
+  color: #023e8a;
+}
+
+/* thông báo lỗi */
+.error {
+  color: red;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* footer */
+footer {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}

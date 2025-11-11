@@ -1,0 +1,110 @@
+/* === Chi tiết sản phẩm (Product Detail) === */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f9ff, #e0f7fa);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Khung chính */
+.detail-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  padding: 30px 60px;
+  width: 700px;
+  text-align: center;
+}
+
+/* Thanh tiêu đề */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.top-bar h1 {
+  color: #0077b6;
+  margin: 0;
+}
+
+/* Nút quay lại và giỏ hàng */
+.btn-back,
+.btn-cart {
+  padding: 8px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-back {
+  background-color: #8ecae6;
+  color: #023047;
+}
+.btn-back:hover {
+  background-color: #219ebc;
+  color: #fff;
+}
+
+.btn-cart {
+  background-color: #0096c7;
+  color: white;
+}
+.btn-cart:hover {
+  background-color: #0077b6;
+}
+
+/* Nội dung chi tiết */
+.product-detail h2 {
+  color: #03045e;
+  margin-bottom: 10px;
+}
+
+.product-detail p {
+  color: #023047;
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 20px;
+  color: #38b000;
+  font-weight: bold;
+}
+
+.add-form {
+  margin-top: 20px;
+}
+
+.btn-add {
+  background-color: #38b000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-add:hover {
+  background-color: #2d6a4f;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}

@@ -1,0 +1,161 @@
+/* ====== Toàn trang ====== */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f7f9fb;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Khung chứa ====== */
+.container {
+  width: 90%;
+  max-width: 600px;
+  background: white;
+  margin: 50px auto;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Thanh quay lại đầu trang ====== */
+.top-bar {
+  margin-bottom: 15px;
+}
+
+.btn-back-top {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-back-top:hover {
+  background-color: #0056b3;
+  transform: translateX(-2px);
+}
+
+/* ====== Tiêu đề ====== */
+h2, h3 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.product-name {
+  color: #0077cc;
+  font-weight: 600;
+  text-align: center;
+  margin-top: -10px;
+  margin-bottom: 25px;
+}
+
+/* ====== Form chỉnh sửa ====== */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+/* Ô chỉ đọc */
+input[readonly] {
+  background-color: #f2f2f2;
+  color: #555;
+  cursor: not-allowed;
+}
+
+/* Khi bật chế độ sửa */
+input:not([readonly]):focus {
+  background-color: #fff9e6;
+  border-color: #ffc107;
+  outline: none;
+}
+
+/* ====== Các nút hành động ====== */
+.actions {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.btn-edit,
+.btn-save,
+.btn-cancel {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 5px;
+  color: white;
+  font-size: 15px;
+  transition: 0.25s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ✏️ Nút Sửa */
+.btn-edit {
+  background-color: #17a2b8;
+}
+.btn-edit:hover {
+  background-color: #138496;
+  transform: translateY(-1px);
+}
+
+/* 💾 Nút Lưu */
+.btn-save {
+  background-color: #28a745;
+}
+.btn-save:hover {
+  background-color: #218838;
+  transform: translateY(-1px);
+}
+
+/* ❌ Nút Huỷ */
+.btn-cancel {
+  background-color: #dc3545;
+}
+.btn-cancel:hover {
+  background-color: #c82333;
+  transform: translateY(-1px);
+}
+
+/* Khi click nút bất kỳ */
+.btn-edit:active,
+.btn-save:active,
+.btn-cancel:active {
+  transform: scale(0.97);
+  box-shadow: none;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .btn-edit,
+  .btn-save,
+  .btn-cancel {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
